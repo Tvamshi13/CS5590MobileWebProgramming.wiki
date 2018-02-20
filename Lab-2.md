@@ -5,8 +5,6 @@ Initially we provide a login page for the user to login, if the user is register
 
  ![](https://github.com/Tvamshi13/CS5590MobileWebProgramming/blob/master/Lab%202/Sign%20in.png)
 
-Round button using HTML styles:
-The below code snippet shows on how to create a round button.
  
 If the user is not registered with the BBC news search app, we are giving user an option to register with the application
 
@@ -32,8 +30,6 @@ The tic tac toe game enables two users to play a game at a time.
 
 If the game is a tie or if the users wants to opt out for a new game,
 a ‘Play Again’ option is provided to play a new game.
-Winner: function that indicates if a user won.
-Checking the winner code:
  
 The winner acknowledgement is being promptly shown along with the user name
  
