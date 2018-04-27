@@ -21,3 +21,5 @@ TvSteps = findViewById(R.id.TvSteps);
 BtnStart = findViewById(R.id.btn_start);
 BtnStop = findViewById(R.id.btn_stop);
 
+Conclusion:
+The steps taken were accurately measured by the app
