@@ -58,7 +58,9 @@ import com.google.android.gms.vision.face.Landmark;
 **Screenshots:**
 Output screenshot with minimal smile output 
 
+![](https://github.com/Tvamshi13/CS5590MobileWebProgramming/blob/master/Mobile%20Assignment%202/Documentation/Screenshot_35.png)
 
+![](https://github.com/Tvamshi13/CS5590MobileWebProgramming/blob/master/Mobile%20Assignment%202/Documentation/Screenshot_36.png)
 **Conclusion:**
 Finally, we have the android app which has Face Detection capabilities, which uses the help of setLandmarkType(ALL_LANDMARKS) and setClassificationType(ALL_CLASSIFICATIONS) features. This would identify all the facial landmarks and classifications on a detected face.
 
