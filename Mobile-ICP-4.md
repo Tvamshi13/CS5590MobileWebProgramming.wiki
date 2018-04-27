@@ -1,6 +1,8 @@
 Step Counter:
 
-The below screen shows the output of the step counter.
+The below screen shows the output of the step counter:
+
+![](https://github.com/Tvamshi13/CS5590MobileWebProgramming/blob/master/Mobile%20ICP%204/Pedometer%20-%20Output.png)
  
 
 The following code snippets were accordingly written in the MainActivity.java file
